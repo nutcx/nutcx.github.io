@@ -4,7 +4,7 @@
     {
       "schemaVersion": 1,
       "packageName": "com.nutcx.tools",
-      "revision": 18,
+      "revision": 21,
       "releases": [
         {
           "versionCode": 61,
@@ -293,6 +293,54 @@
             "appOpen": "ca-app-pub-4163787779715408/2415550938"
           },
           "adSettingsSha256": "c4f102ff3d7fb1294f9db24fc184ffc7927e3ccf7c2097057578f2e2d6e8963c"
+        },
+        {
+          "versionCode": 79,
+          "certificateSha256": [
+            "dbc955c7ae55ef2f5223ea16d5a5f811dac22746925d103669a266307a2bf3cd",
+            "e5c4ecb0b8b5a03f5270503c0a0ecd28e22c8a36dd0f08ac3604ff38ad2f2ea3",
+            "6cf2a235ab1f2587cfcd401181a6b763623e2eaa539fbfb6360f493862ced2c7",
+            "4377da764a8c843b6303cd9cfd5379b3311c14c7fb8597ef82dc6bc57af1122b"
+          ],
+          "adSettings": {
+            "appId": "ca-app-pub-4163787779715408~1702174417",
+            "banner": "ca-app-pub-4163787779715408/9396831600",
+            "interstitial": "ca-app-pub-4163787779715408/3437927916",
+            "appOpen": "ca-app-pub-4163787779715408/2415550938"
+          },
+          "adSettingsSha256": "c4f102ff3d7fb1294f9db24fc184ffc7927e3ccf7c2097057578f2e2d6e8963c"
+        },
+        {
+          "versionCode": 80,
+          "certificateSha256": [
+            "dbc955c7ae55ef2f5223ea16d5a5f811dac22746925d103669a266307a2bf3cd",
+            "e5c4ecb0b8b5a03f5270503c0a0ecd28e22c8a36dd0f08ac3604ff38ad2f2ea3",
+            "6cf2a235ab1f2587cfcd401181a6b763623e2eaa539fbfb6360f493862ced2c7",
+            "4377da764a8c843b6303cd9cfd5379b3311c14c7fb8597ef82dc6bc57af1122b"
+          ],
+          "adSettings": {
+            "appId": "ca-app-pub-4163787779715408~1702174417",
+            "banner": "ca-app-pub-4163787779715408/9396831600",
+            "interstitial": "ca-app-pub-4163787779715408/4071723781",
+            "appOpen": "ca-app-pub-4163787779715408/2415550938"
+          },
+          "adSettingsSha256": "a0d510b022568d8503860cb3768695d81bb25ae760b5fa49155f171ca46d80fd"
+        },
+        {
+          "versionCode": 81,
+          "certificateSha256": [
+            "dbc955c7ae55ef2f5223ea16d5a5f811dac22746925d103669a266307a2bf3cd",
+            "e5c4ecb0b8b5a03f5270503c0a0ecd28e22c8a36dd0f08ac3604ff38ad2f2ea3",
+            "6cf2a235ab1f2587cfcd401181a6b763623e2eaa539fbfb6360f493862ced2c7",
+            "4377da764a8c843b6303cd9cfd5379b3311c14c7fb8597ef82dc6bc57af1122b"
+          ],
+          "adSettings": {
+            "appId": "ca-app-pub-4163787779715408~1702174417",
+            "banner": "ca-app-pub-4163787779715408/9396831600",
+            "interstitial": "ca-app-pub-4163787779715408/4071723781",
+            "appOpen": "ca-app-pub-4163787779715408/2415550938"
+          },
+          "adSettingsSha256": "a0d510b022568d8503860cb3768695d81bb25ae760b5fa49155f171ca46d80fd"
         }
       ]
     },
